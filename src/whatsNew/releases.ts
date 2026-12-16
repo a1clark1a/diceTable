@@ -13,6 +13,15 @@ export interface Release {
 // highlight, what they will see or can now do, no em-dashes.
 export const RELEASES: readonly Release[] = [
   {
+    version: '2.4.2',
+    date: '2026-12-15',
+    title: 'Worked examples in the docs',
+    highlights: [
+      'Many Glossary terms and parts of The Math now end with See it worked out, which opens those rolls in a working table.',
+      'Each part of the Docs now opens with its own title, like Glossary or The Math, so a page you reach from a link says where you are.',
+    ],
+  },
+  {
     version: '2.4.1',
     date: '2026-10-11',
     title: 'Dice questions in the docs',

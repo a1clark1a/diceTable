@@ -6,6 +6,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [2.4.2] - 2026-12-15
+
 ### Added
 
 - Glossary and The Math now link to the dice question that puts each idea to work. Terms like Keep highest, Reroll, Explode, Dice pool, Critical and Advantage, and the math sections behind them, end with See it worked out and a link to the page where those rolls are already in a working table you can change.
@@ -320,7 +322,8 @@ Initial public release. Prior development history is preserved in the git commit
 - Versioned `localStorage` persistence with schema validation.
 - PWA with offline support.
 
-[Unreleased]: https://github.com/a1clark1a/diceTable/compare/v2.4.1...HEAD
+[Unreleased]: https://github.com/a1clark1a/diceTable/compare/v2.4.2...HEAD
+[2.4.2]: https://github.com/a1clark1a/diceTable/releases/tag/v2.4.2
 [2.4.1]: https://github.com/a1clark1a/diceTable/releases/tag/v2.4.1
 [2.4.0]: https://github.com/a1clark1a/diceTable/releases/tag/v2.4.0
 [2.3.0]: https://github.com/a1clark1a/diceTable/releases/tag/v2.3.0
