@@ -6,6 +6,20 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [2.4.2] - 2026-12-15
+
+### Added
+
+- Glossary and The Math now link to the dice question that puts each idea to work. Terms like Keep highest, Reroll, Explode, Dice pool, Critical and Advantage, and the math sections behind them, end with See it worked out and a link to the page where those rolls are already in a working table you can change.
+
+### Changed
+
+- Each part of the Docs now opens with its own title, such as Glossary or The Math, under a small Docs label, so a page you reach from a search or a shared link says which part of the Docs it is. The sentence that described all four parts at the top of every page is gone, since each part already opens with its own.
+
+### Fixed
+
+- Opening robots.txt, sitemap.xml or llms.txt in a browser that has used DiceTable before now shows the file, instead of the DiceTable app.
+
 ## [2.4.1] - 2026-10-11
 
 ### Added
@@ -308,7 +322,8 @@ Initial public release. Prior development history is preserved in the git commit
 - Versioned `localStorage` persistence with schema validation.
 - PWA with offline support.
 
-[Unreleased]: https://github.com/a1clark1a/diceTable/compare/v2.4.1...HEAD
+[Unreleased]: https://github.com/a1clark1a/diceTable/compare/v2.4.2...HEAD
+[2.4.2]: https://github.com/a1clark1a/diceTable/releases/tag/v2.4.2
 [2.4.1]: https://github.com/a1clark1a/diceTable/releases/tag/v2.4.1
 [2.4.0]: https://github.com/a1clark1a/diceTable/releases/tag/v2.4.0
 [2.3.0]: https://github.com/a1clark1a/diceTable/releases/tag/v2.3.0
